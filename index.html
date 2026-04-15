@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Exercícios JS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+
+    <aside>
+      <h2>E X E R C Í C I O S</h2>
+      <button onclick="mudarCategoria('ternario')" id="btn-ternario" class="ativo">
+        If Ternário
+      </button>
+      <button onclick="mudarCategoria('switch')" id="btn-switch">
+        Switch Case
+      </button>
+      <button onclick="mudarCategoria('repeticao_for')" id="btn-repeticao_for">
+        Laço: For
+      </button>
+      <button onclick="mudarCategoria('repeticao_while')" id="btn-repeticao_while">
+        Laço: While
+      </button>
+      <button onclick="mudarCategoria('repeticao_dowhile')" id="btn-repeticao_dowhile">
+        Laço: Do While
+      </button>
+      <button onclick="mudarCategoria('objetos')" id="btn-objetos">
+        Objetos e Arrays
+      </button>
+    </aside>
+
+    <main>
+      <div class="card-exercicio">
+        <h4 id="categoria-titulo">Categoria</h4>
+        <h1 id="exercicio-titulo">Título do Exercício</h1>
+        <p id="exercicio-enunciado">
+          O enunciado vai aparecer aqui...
+        </p>
+
+        <div id="area-codigo">
+          <p>Clique no botão abaixo para testar o código deste exercício:</p>
+          <button id="btn-executar" onclick="executarCodigo()">
+            ▶️ Executar Exercício
+          </button>
+        </div>
+      </div>
+
+      <div class="paginacao">
+        <button id="btn-anterior" onclick="navegar(-1)">⬅️ Anterior</button>
+        <span id="contador-pagina">Página 1 de X</span>
+        <button id="btn-proximo" onclick="navegar(1)">Próximo ➡️</button>
+      </div>
+    </main>
+
+    <script src="dados.js"></script>
+    <script src="app.js"></script>
+  </body>
+
+</html>
